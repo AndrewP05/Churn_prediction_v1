@@ -1,5 +1,7 @@
 # Analisis de abandono de vendedores - Churn
 
+[**➔ Ver en Google Colab**](https://colab.research.google.com/github/AndrewP05/Churn_prediction_v1/blob/main/Churn_Prediction_v2_0.ipynb)
+
 ### Introducción  
 
 El Churn es tambien conocido como tasa de cancelación y hace referencia a la cantidad o porcentaje de clientes que dejan de utilizar los servicios de una compañia en un periodo de tiempo determinado.
